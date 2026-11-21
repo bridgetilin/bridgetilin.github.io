@@ -1,7 +1,9 @@
 papers:
   - title: "OmitEHR: Scalable Omission Detection in LLM Generated Clinical Summaries"
     authors: "<b>Bridget Lin</b><sup>*</sup>, Ryan Welch<sup>*</sup>, Bobak Seddighzadeh, Fran Riley, Kaitlyn Stoehr, Margarita Pipinos, Dimitri Speron, Emma Sage, Sneha Jain, Nigam Shah, Emily Alsentzer"
-    venue: "ML4H 2026. arXiv and code coming soon."
+    venue: "ML4H 2026."
+    paper_pdf: "https://arxiv.org/abs/2611.19343"
+    code: "https://github.com/alsentzerlab/omitehr"
     selected: y
 
   - title: "CARE: A Conformal Safety Layer for Medical Summarization"
@@ -13,8 +15,14 @@ papers:
 
   - title: "Deployment-Centered Evaluation: Predicting Query-Level Rejection Risk in a Clinical LLM System"
     authors: "Alyssa Unell, Miguel Fuentes, Brenna Li, <b>Bridget Lin</b>, Meena Jagadeesan, Sanmi Koyejo, Nigam H. Shah"
-    venue: "arXiv preprint. 2026."
+    venue: "NeurIPS Responsible Communication of Machine Learning Research in Biomedicine Workshop (Oral); NeurIPS GenAI4Health Workshop. 2026."
     paper_pdf: "https://arxiv.org/abs/2606.12702"
+    selected: y
+
+  - title: "A Living Benchmark for Information Retrieval from Electronic Health Records"
+    authors: "Jordan L. Cahoon, Chloe O. Stanwyck, Sulaiman Somani, Philip Chung, Kevin R Keet, Kameron C. Black, Andrea T. Fisher, Sarita Khemani, Jerry Liu, Stephen Ma, Saloni K. Maharaj, Rita M. Pandya, Eduardo Perez-Guerrero, Priyanka Pillai, Lisa Shieh, David J.H. Wu, James Xie, James C. McAvoy, Teresa Nguyen, Jessica Tran, Lucy Yin, <b>Bridget Lin</b>, Alison Callahan, Jason A. Fries, Nigam H. Shah, Emily Alsentzer"
+    venue: "arXiv preprint. 2026."
+    paper_pdf: "https://arxiv.org/abs/2609.30205"
     selected: y
 
   - title: "Pediatric Renal Transplants: Effects of Intraoperative Management on Postoperative Kidney Function"
